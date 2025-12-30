@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&family=Bebas+Neue&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+/* font-family: "Work Sans", sans-serif; */
+*{
+    margin: 0;
+    padding: 0;
+}
+#Hero{
+    height: 815px;
+    background-image: url("../assets/hero-bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 6;
+}
+
+.hero-contant{
+   width: 700px;
+   font-family: work sans;
+   font-size: 20px;
+   font-weight: 600;
+   letter-spacing: 0%;
+   text-align: center;
+}
+
+.hade{
+    font-size: small;
+    color: white;
+}
+
+.continar{
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contant{
+    color: white;
+    text-align: center;
+}
+
+button{
+    color: white;
+    background-color: rgb(14, 213, 14);
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 10px;
+}
