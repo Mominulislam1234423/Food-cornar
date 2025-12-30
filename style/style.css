@@ -1,47 +1,58 @@
 @import url('https://fonts.googleapis.com/css2?family=Asimovian&family=Bebas+Neue&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
 /* font-family: "Work Sans", sans-serif; */
-*{
+* {
     margin: 0;
     padding: 0;
 }
-#Hero{
+
+body {
+    background-color: rgb(40, 42, 45);
+}
+
+#Hero {
     height: 815px;
     background-image: url("../assets/hero-bg.png");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
+    background-blend-mode: overlay;
+    background-color: rgba(0, 0, 0, 0);
     display: flex;
     justify-content: center;
     align-items: center;
     opacity: 6;
+    width: 90%;
+    margin: 0 auto;
 }
 
-.hero-contant{
-   width: 700px;
-   font-family: work sans;
-   font-size: 20px;
-   font-weight: 600;
-   letter-spacing: 0%;
-   text-align: center;
+.hero-contant {
+    width: 700px;
+    font-family: work sans;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0%;
+    text-align: center;
 }
 
-.hade{
+.hade {
     font-size: small;
     color: white;
 }
 
-.continar{
+.continar {
     color: white;
     text-align: center;
     margin-bottom: 20px;
 }
 
-.contant{
+.contant {
     color: white;
     text-align: center;
+    font-size: 12px;
 }
 
-button{
+button {
     color: white;
     background-color: rgb(14, 213, 14);
     text-align: center;
@@ -49,4 +60,192 @@ button{
     border-radius: 10px;
     border: none;
     margin-top: 10px;
+}
+
+#card-box {
+    width: 90%;
+    height: 500px;
+    margin: 0 auto;
+    margin-top: 50px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.main {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.box1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 190px;
+}
+
+.box2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 190px;
+    margin-left: 50px;
+
+}
+
+.box3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 190px;
+    margin-left: 50px;
+
+}
+
+.btn {
+    background-color: rgb(198, 205, 212);
+    padding: 5px 16px;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.main-box .box1 p {
+    font-size: 10px;
+    text-align: center;
+    color: gray;
+}
+
+.main-box .box2 p {
+    font-size: 10px;
+    text-align: center;
+    color: gray;
+}
+
+.main-box .box3 p {
+    font-size: 10px;
+    text-align: center;
+    color: gray;
+}
+
+.about {
+    width: 90%;
+    height: 500px;
+    margin: 0 auto;
+    margin-top: 20px;
+    display: flex;
+}
+
+.about-img {
+    background-image: url("../assets/foods.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: overlay;
+    height: 500px;
+    width: 50%;
+}
+
+.about-contant {
+    background-color: white;
+    height: 500px;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.about-contant h2 {
+    font-weight: bold;
+    width: 400px;
+    text-align: center;
+}
+
+.about-contant p {
+    font-size: 12px;
+    color: gray;
+    margin: 5px;
+}
+
+.about-contant h6 {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+hr {
+    color: gray;
+    width: 100%;
+}
+
+.icno {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.card {
+    height: 500px;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 20px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card p {
+    font-size: 10px;
+    text-align: center;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.social {
+     background-image: url("../assets/social-bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: overlay;
+    background-color:rgba(252, 254, 255, 0.639);
+    height: 400px;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-contant{
+text-align: center;
+}
+
+.social-contant h2 {
+    font-weight: bold;
+    width: 400px;
+    text-align: center;
+}
+
+.social-contant p {
+    font-size: 12px;
+    color: gray;
+    margin: 5px;
+}
+
+.social-contant h6{
+    font-size: 12px;
+    font-weight: bold;
+    margin: 10px;
 }
